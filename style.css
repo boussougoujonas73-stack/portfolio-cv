@@ -1,0 +1,28 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #0f172a; color: white; }
+
+header nav { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  padding: 1rem 5%;
+}
+header ul { display: flex; gap: 2rem; list-style: none; }
+
+#apropos { text-align: center; padding: 4rem 2rem; }
+#apropos img { width: 150px; border-radius: 50%; }
+
+.badges { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+.badge { background: #1e293b; padding: 0.5rem 1rem; border-radius: 20px; }
+
+.grille-projets { 
+  display: flex; 
+  gap: 2rem; 
+  flex-wrap: wrap; 
+  justify-content: center;
+  padding: 2rem;
+}
+.carte-projet { background: #1e293b; padding: 1.5rem; border-radius: 10px; width: 300px; }
+
+footer { text-align: center; padding: 2rem; }
